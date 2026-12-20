@@ -1,0 +1,17 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/pagina-que-nao-existe/",
+  "preferredVersions": { "php": "8.2", "wp": "latest" },
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/wpjoinville/wp-joinville-404-game",
+        "ref": "main",
+        "path": "wp-joinville-404-game"
+      },
+      "options": { "activate": true }
+    }
+  ]
+}
